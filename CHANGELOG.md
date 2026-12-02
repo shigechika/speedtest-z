@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.17.2](https://github.com/shigechika/speedtest-z/compare/v0.17.1...v0.17.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** cap pyOpenSSL below 26.5 (pyopenssl-psk needs _CallbackExceptionHelper) ([#77](https://github.com/shigechika/speedtest-z/issues/77)) ([aaddcea](https://github.com/shigechika/speedtest-z/commit/aaddcea128751545565b85be1bace17e252044b8))
+
 ## [0.17.1](https://github.com/shigechika/speedtest-z/compare/v0.17.0...v0.17.1) (2026-11-14)
 
 
