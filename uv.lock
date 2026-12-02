@@ -1271,9 +1271,10 @@ wheels = [
 
 [[package]]
 name = "speedtest-z"
-version = "0.16.2"
+version = "0.17.1"
 source = { editable = "." }
 dependencies = [
+    { name = "pyopenssl" },
     { name = "selenium" },
     { name = "zappix" },
 ]
@@ -1310,6 +1311,7 @@ requires-dist = [
     { name = "opentelemetry-api", marker = "extra == 'otel'" },
     { name = "opentelemetry-exporter-otlp-proto-http", marker = "extra == 'otel'" },
     { name = "opentelemetry-sdk", marker = "extra == 'otel'" },
+    { name = "pyopenssl", specifier = "<26.5" },
     { name = "pytest", marker = "extra == 'test'" },
     { name = "pytest-cov", marker = "extra == 'test'" },
     { name = "ruff", marker = "extra == 'dev'" },

@@ -29,6 +29,10 @@ classifiers = [
 dependencies = [
     "selenium>=4.10,<5",
     "zappix>=1.2,<2",
+    # zappix -> pyopenssl-psk (unmaintained since 2019) imports
+    # OpenSSL.SSL._CallbackExceptionHelper, which pyOpenSSL 26.5 removed.
+    # Drop this cap when zappix stops needing pyopenssl-psk.
+    "pyopenssl<26.5",
 ]
 
 [project.optional-dependencies]
