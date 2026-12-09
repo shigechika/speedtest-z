@@ -32,7 +32,7 @@ dependencies = [
     # zappix -> pyopenssl-psk (unmaintained since 2019) imports
     # OpenSSL.SSL._CallbackExceptionHelper, which pyOpenSSL 26.5 removed.
     # Drop this cap when zappix stops needing pyopenssl-psk.
-    "pyopenssl<26.5",
+    "pyopenssl<26.6",
 ]
 
 [project.optional-dependencies]
